@@ -11550,7 +11550,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1b43dfaee5fb2c14e843cc98381189ae, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  tituloNivel: 'Nivel 1: El Claro de los Robles'
+  tituloNivel: 'Nivel 2: El Pantano Neblinoso'
+  mostrarContadorLlaves: 1
+  llavesNecesarias: 3
 --- !u!4 &2073500385
 Transform:
   m_ObjectHideFlags: 0
