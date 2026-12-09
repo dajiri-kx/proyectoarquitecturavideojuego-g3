@@ -1,9 +1,12 @@
+
 using UnityEngine;
 
-// Guarda el progreso del Nivel 1 mientras se juega.
+// Guarda el progreso de las llaves y recompensas de los niveles.
 public static class EstadoNivel
 {
     public static bool tieneLlave = false;
+    public static int llavesRecolectadas = 0;
+
     public static int recompensas = 0;
     public static bool nivelCompletado = false;
 
@@ -13,6 +16,7 @@ public static class EstadoNivel
     public static void Reiniciar()
     {
         tieneLlave = false;
+        llavesRecolectadas = 0;
         recompensas = 0;
         nivelCompletado = false;
         mensaje = "";
