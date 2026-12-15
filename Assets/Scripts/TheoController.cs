@@ -7,7 +7,7 @@ public class TheoController : MonoBehaviour
     [Header("Movement Settings")]
     [SerializeField] private float walkSpeed = 4.5f;
     [SerializeField] private float runSpeed = 7.5f;
-    [SerializeField] private float jumpForce = 11.5f;
+    [SerializeField] private float jumpForce = 13.5f;
     [SerializeField] private bool allowRun = true;
 
     [Header("Top-Down / 4-Way Free Movement Option")]
@@ -114,7 +114,7 @@ public class TheoController : MonoBehaviour
         }
 
         // Attack input: Left Click, J, X, or Left Control
-        if ((Input.GetMouseButtonDown(0) || Input.GetKeyDown(KeyCode.J) || Input.GetKeyDown(KeyCode.X) || Input.GetKeyDown(KeyCode.LeftControl)) 
+        if ((Input.GetMouseButtonDown(0) || Input.GetKeyDown(KeyCode.J) || Input.GetKeyDown(KeyCode.X) || Input.GetKeyDown(KeyCode.LeftControl))
             && Time.time >= lastAttackTime + attackCooldown)
         {
             PerformAttack();

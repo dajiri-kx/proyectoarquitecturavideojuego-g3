@@ -6,9 +6,15 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
-    path: Assets/Scenes/SampleScene.unity
-    guid: 8c9cfa26abfee488c85f1582747f6a02
+    path: Assets/Scenes/MenuPrincipal.unity
+    guid: 345e34ee3e268464b80b89c70f4da6a9
   - enabled: 1
     path: Assets/Nivel1_ClaroRobles/Nivel1_ClaroRobles.unity
     guid: 5e19450069718cd418549a2b564fc892
+  - enabled: 1
+    path: Assets/Scenes/Nivel2_PantanoNeblinoso.unity
+    guid: c5cd20f20d3ae8a40a9a433790f55cf1
+  - enabled: 1
+    path: Assets/Scenes/SampleScene.unity
+    guid: 8c9cfa26abfee488c85f1582747f6a02
   m_configObjects: {}
